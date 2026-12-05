@@ -28,9 +28,9 @@ area:
     tool: ecc
     pdk: ics55
     freq_mhz: 100
-    measured: '2026-09-30'
-    toolchain: bsc 2026.01 · yosys 0.68+195 · ecc 0.1.0a11
-    gen_digest: sha256:eb02590fcbb3c47c
+    measured: '2026-12-06'
+    toolchain: bsc 2026.01 · ecc 0.1.0a12
+    gen_digest: sha256:0c79090653095969
 params:
   aw:
     type: choice
