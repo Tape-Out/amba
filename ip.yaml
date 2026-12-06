@@ -1,11 +1,11 @@
 name: amba
 version: 0.1.0
-spec: '0.1'
+spec: '0.3'
 kind: library
 identity:
   slug: amba-tapeout-bsv
-  display_name: AMBA bindings for the neutral register contract
-  summary: The only place in the library that knows what APB4 looks like.
+  display_name: AMBA bindings for the neutral register and memory contracts
+  summary: APB4, AHB5, AXI4-Lite, full AXI4 burst (MemIf) and AXI4-Stream (Stream) adapters.
   category: infrastructure
   maturity: simulated
 deps:
@@ -30,7 +30,7 @@ area:
     freq_mhz: 100
     measured: '2026-12-06'
     toolchain: bsc 2026.01 · ecc 0.1.0a12
-    gen_digest: sha256:0c79090653095969
+    gen_digest: sha256:11cfd8127344d9d9
 params:
   aw:
     type: choice
