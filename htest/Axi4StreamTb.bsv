@@ -3,6 +3,7 @@ package Axi4StreamTb;
 import AmbaCfg::*;
 import StmtFSM::*;
 import Stream::*;
+import StreamChan::*;
 import Axi4Stream::*;
 
 (* synthesize *)

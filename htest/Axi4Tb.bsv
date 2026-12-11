@@ -5,6 +5,7 @@ import StmtFSM::*;
 import FIFOF::*;
 import Vector::*;
 import MemIf::*;
+import Waist::*;
 import Axi4::*;
 
 (* synthesize *)

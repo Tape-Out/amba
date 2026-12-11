@@ -1,0 +1,15 @@
+[options]
+mode bmc
+depth 4
+
+[engines]
+smtbmc bitwuzla
+
+[script]
+read -formal mkAmbaFormalTop.v
+read -formal -sv amba_props.sv
+prep -top amba_props
+
+[files]
+build/mkAmbaFormalTop.v
+amba_props.sv
